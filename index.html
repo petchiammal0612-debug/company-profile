@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PREEZY Builders — Company Profile</title>
+
+  <!-- Bootstrap cdn-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{--brand:#0d6efd; --muted:#6c757d}
+    body{font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    .hero{background: linear-gradient(90deg, rgba(13,110,253,0.08), rgba(13,110,253,0.02)); padding:70px 0;}
+    .project-card img{height:200px; object-fit:cover}
+    .cta-btn{border-radius:10px}
+    footer{background:#f8f9fa; padding:30px 0}
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR-->
+<nav class="navbar navbar-expand-lg navbar-light bg-black shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-white" href="#">PREEZY BUILDERS</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMain">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMain">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#team">Team</a></li>
+        <li class="nav-item"><a class="nav-link btn btn-primary text-white ms-2 cta-btn" href="#contact-section">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO-->
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-center ">
+      <div class="col-md-7">
+        <h1 class="display-6 fw-bold">Reliable builders. Quality construction. Timely delivery.</h1>
+        <p class="lead text-muted">We deliver residential and commercial projects with clear timelines and durable materials. Trusted by hundreds of clients.</p>
+        <a href="#contact-section" class="btn btn-primary btn-lg me-2">Get a Quote</a>
+        <a href="#projects" class="btn btn-outline-secondary btn-lg">View Projects</a>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="building.jpeg "style="width:500px;height:500px;object-fit:cover" alt="construction" class="img-fluid rounded shadow-sm">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row g-4 align-items-center">
+      <div class="col-md-6">
+        <h2 class="fw-bold">About Preezy Builders</h2>
+        <p class="text-muted">Founded in 2010, Preezy Builders specializes in end-to-end construction services — planning, site development, civil works, finishing and after-sales maintenance. We focus on safety, transparency and delivering on schedule.</p>
+
+        <ul class="list-unstyled">
+          <li>• ISO-certified processes (customize if you have certifications)</li>
+          <li>• Transparent billing and progress reports</li>
+          <li>• 1-year workmanship warranty on all projects</li>
+        </ul>
+      </div>
+      <div class="col-md-6">
+        <!--cards -->
+        <div class="row">
+          <div class="col-6 mb-3">
+            <div class="card shadow-sm p-3">
+              <h3 class="mb-0">250+</h3>
+              <small class="text-muted">Projects Completed</small>
+            </div>
+          </div>
+          <div class="col-6 mb-3">
+            <div class="card shadow-sm p-3">
+              <h3 class="mb-0">15+</h3>
+              <small class="text-muted">Years Experience</small>
+            </div>
+          </div>
+          <div class="col-6 mb-3">
+            <div class="card shadow-sm p-3">
+              <h3 class="mb-0">98%</h3>
+              <small class="text-muted">Client Satisfaction</small>
+            </div>
+          </div>
+          <div class="col-6 mb-3">
+            <div class="card shadow-sm p-3">
+              <h3 class="mb-0">50+</h3>
+              <small class="text-muted">Skilled Workers</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES-->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Residential Construction</h5>
+            <p class="card-text text-muted">Individual homes, apartment complexes, interior finishes and landscaping. End-to-end service from foundation to handover.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Commercial Buildings</h5>
+            <p class="card-text text-muted">Retail complexes, office spaces and warehouses with robust structural design and MEP coordination.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 shadow-sm p-3">
+          <div class="card-body">
+            <h5 class="card-title">Renovation & Retrofitting</h5>
+            <p class="card-text text-muted">Upgrade existing structures for safety, aesthetics or new functionality without major downtime.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-5">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Featured Projects</h2>
+    <div class="row g-3">
+      <!--  items -->
+      <div class="col-md-4">
+        <div class="card project-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1568605114967-8130f3a36994?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" class="card-img-top" alt="project">
+          <div class="card-body">
+            <h5 class="card-title">Green Heights Residences</h5>
+            <p class="card-text text-muted">A 40-unit apartment complex delivered in 10 months with sustainable materials.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card project-card shadow-sm">
+          <img src="mall.jpg" class="card-img-top" alt="project">
+          <div class="card-body">
+            <h5 class="card-title">Metro Mall Renovation</h5>
+            <p class="card-text text-muted">Renovation of retail mall spaces with improved circulation and facade work.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card project-card shadow-sm">
+          <img src="https://images.unsplash.com/photo-1523413651479-597eb2da0ad6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" class="card-img-top" alt="project">
+          <div class="card-body">
+            <h5 class="card-title">Riverside Villas</h5>
+            <p class="card-text text-muted">Luxury villas completed with landscaping and custom finishes.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section id="team" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="fw-bold mb-4">Our Team</h2>
+    <div class="row g-4">
+      <div class="col-md-3">
+        <div class="card text-center p-3  ">
+          <img src="premj.jpeg" class="rounded-circle mx-auto" style="width:100px;height:100px;object-fit:cover" alt="ceo">
+          <div class="card-body">
+            <h6 class="card-title mb-0">R.Prema</h6>
+            <small class="text-muted">Founder & CEO</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center p-3">
+          <img src="senoritaa.jpeg" class="rounded-circle mx-auto" style="width:100px;height:100px;object-fit:cover" alt="cto">
+          <div class="card-body">
+            <h6 class="card-title mb-0">M.Akshaya</h6>
+            <small class="text-muted">Project Head</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center p-3">
+          <img src="dinesh bro.jpeg" class="rounded-circle mx-auto" style="width:100px;height:100px;object-fit:cover" alt="manager">
+          <div class="card-body">
+            <h6 class="card-title mb-0">Dinesh</h6>
+            <small class="text-muted">Site Manager</small>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-3">
+        <div class="card text-center p-3">
+          <img src="raja bro.jpeg" class="rounded-circle mx-auto" style="width:100px;height:100px;object-fit:cover" alt="engineer">
+          <div class="card-body">
+            <h6 class="card-title mb-0">Raja</h6>
+            <small class="text-muted">Structural Engineer</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Contact Section -->
+<section class="contact-section">
+    <div class="container">
+        <h2 class="fw-bold mb-4">Contact</h2>
+        <div class="row g-4">
+            <!-- Contact Form -->
+            <div class="col-md-6">
+                <div class="contact-form p-4 shadow rounded">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" class="form-control" placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="text" class="form-control" placeholder="Enter phone number">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Your Message</label>
+                            <textarea class="form-control" rows="4" placeholder="Write your message..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="col-md-6">
+                <div class="contact-info p-4 shadow rounded">
+                    <h4>Our Office</h4>
+                    <p><strong>Address:</strong> 32/1, Anna Nagar, Chennai – 600001</p>
+                    <p><strong>Email:</strong> preezybuilders@gmail.com</p>
+                    <p><strong>Phone:</strong> +91 98765 43210</p>
+                    <p><strong>Working Hours:</strong> Mon - Sat : 9:00 AM to 7:00 PM</p>
+
+                    <hr>
+
+                    <h4>Find Us on Map</h4>
+                    <iframe 
+                        src="https://maps.google.com/maps?q=Chennai&t=&z=13&ie=UTF8&iwloc=&output=embed" 
+                        width="100%" height="250" style="border:0;" allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ 
+</body>
+</html>
+
+ 
